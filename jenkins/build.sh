@@ -1,7 +1,7 @@
 #!/bin/bash
 # Jenkins Freestyle "Execute shell" step - PDC Assignment 2 (FA23-BCS-006)
 # Credentials (Jenkins Credentials, injected with "Use secret text(s) or file(s)"):
-#   KAGGLE_USERNAME / KAGGLE_KEY   <- credential "kaggle-api"
+#   KAGGLE_USERNAME / KAGGLE_API_TOKEN <- credential "kaggle-api"
 #   DOCKER_USER     / DOCKER_TOKEN <- credential "dockerhub"
 set -euo pipefail
 
