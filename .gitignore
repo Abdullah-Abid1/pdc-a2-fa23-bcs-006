@@ -2,3 +2,4 @@ app/model/
 .stage/
 __pycache__/
 kaggle.json
+report/
