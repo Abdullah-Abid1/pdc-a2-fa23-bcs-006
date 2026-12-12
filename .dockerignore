@@ -1,0 +1,6 @@
+.git
+data
+kaggle
+jenkins
+*.txt
+!app/requirements.txt

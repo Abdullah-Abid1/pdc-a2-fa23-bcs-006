@@ -1,0 +1,20 @@
+{
+  "id": "abdullahabid121/pdc-a2-fa23-bcs-006-train",
+  "title": "pdc-a2-fa23-bcs-006-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "abdullahabid121/pdc-a2-fa23-bcs-006-data",
+    "abdullahabid121/pdc-a2-fa23-bcs-006-ckpt"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
